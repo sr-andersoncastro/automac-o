@@ -1,12 +1,105 @@
 {
-  "padrao": "Reels curtos com gancho de conta rápida ('essa corrida paga?') e posts de carrossel/tabela salvável sobre custo por km. Sem promessa de ganho; foco em decidir melhor.",
+  "padrao": "Reels curtos mostrando o card colorido sobre a oferta (verde/vermelho/dourado), a Ny e o mapa de calor, com CTA de 7 dias grátis; posts de carrossel/arte salváveis explicando as cores e o radar.",
   "itens": [
-    {"tipo":"REELS","dia":"seg","hora":"18:30","gancho":"Essa corrida paga? Faz a conta em 5 segundos","roteiro":"0-3s: tela com corrida de R$ 9 por 7 km, texto 'Aceita ou recusa?'. 3-10s: mostra a conta do valor por km e o tempo até o embarque. 10-20s: [APP] marca a corrida como boa ou ruim. 20-25s: 'Baixe o [APP] e decida em segundos'.","legenda":"Antes de aceitar, faz a conta: valor por km + tempo até o passageiro. O [APP] mostra isso na hora. Salva esse vídeo pra lembrar! 🚗","hashtags":["#motoristadeaplicativo","#uber","#99","#inDrive","#motorista"]},
-    {"tipo":"REELS","dia":"ter","hora":"07:30","gancho":"3 sinais de corrida ruim que você precisa recusar","roteiro":"0-3s: 'Antes de aceitar, olha isso'. Cada sinal em 5s com texto grande: 1) valor por km baixo, 2) embarque muito longe, 3) destino em região vazia. Fim: 'O [APP] avisa quando é assim'.","legenda":"3 sinais que todo motorista devia checar antes de aceitar. Qual desses você já caiu? Conta nos comentários 👇","hashtags":["#motoristadeaplicativo","#dicasdemotorista","#uber","#99"]},
-    {"tipo":"IMAGE","dia":"qua","hora":"12:00","gancho":"Quanto rende seu km de verdade?","roteiro":"Arte tabela: colunas 'Valor da corrida', 'Km rodados', 'Valor por km'. Exemplos ilustrativos (identificar como exemplo). Rodapé: 'Calcule o seu no [APP]'.","legenda":"Tabela pra salvar: quanto cada km realmente paga. Os números são exemplos, o seu depende da cidade e da hora. Calcule o seu no [APP].","hashtags":["#motoristadeaplicativo","#uber","#99"]},
-    {"tipo":"REELS","dia":"qui","hora":"18:30","gancho":"Corrida de R$ 8 por 6 km: vale?","roteiro":"0-3s: pergunta na tela. 3-12s: conta mostrando valor por km e tempo parado. 12-20s: comparação com uma corrida melhor. 20-25s: chamada para o [APP].","legenda":"Nem toda corrida que parece boa é boa. Faz a conta antes de aceitar. Compartilha com aquele amigo motorista 🤝","hashtags":["#motoristadeaplicativo","#uber","#99","#motorista"]},
-    {"tipo":"IMAGE","dia":"sex","hora":"21:00","gancho":"Erros que fazem você perder tempo e combustível","roteiro":"Arte com 3 erros: aceitar sem olhar o embarque, ignorar o trânsito, rodar em região sem demanda. Rodapé com o logo do [APP].","legenda":"Esses erros custam combustível e tempo. Marca um motorista que precisa ver isso. [APP] ajuda a evitar.","hashtags":["#motoristadeaplicativo","#dicasdemotorista"]},
-    {"tipo":"REELS","dia":"sab","hora":"12:00","gancho":"Como eu escolho minhas corridas em 3 segundos","roteiro":"Gravação de tela do [APP] com uma corrida chegando, destaque em verde/vermelho. Narração curta explicando o que olhar. Fecha com 'Testa de graça'.","legenda":"Escolher rápido, sem achismo. Esse é o jeito. Testa o [APP] e me conta o que achou.","hashtags":["#motoristadeaplicativo","#uber","#99","#inDrive"]},
-    {"tipo":"REELS","dia":"dom","hora":"18:30","gancho":"Pergunta pros motoristas: qual a pior corrida que você já aceitou?","roteiro":"Vídeo falando para a câmera, 15s, tom de conversa. Pede comentários. Fim: 'No [APP] isso não passa batido'.","legenda":"Conta aqui embaixo a pior que você já aceitou 😅 As melhores respostas eu comento.","hashtags":["#motoristadeaplicativo","#uber","#99","#motorista"]}
+    {
+      "tipo": "REELS",
+      "dia": "seg",
+      "hora": "18:30",
+      "gancho": "Chegou a corrida. Verde ou vermelho? Você nem precisa ler",
+      "roteiro": "0-3s: gravação de tela, oferta chegando, texto 'Aceita?'. 3-10s: o card do ColorDrive aparece em VERMELHO sobre a oferta; narração: 'Vermelho, abaixo da minha meta'. 10-17s: outra oferta, card VERDE: 'Verde, bora'. 17-25s: 'Você define a meta, o ColorDrive pinta a corrida'.",
+      "legenda": "A cor decide por você em um segundo: vermelho abaixo da sua meta, laranja média, verde boa, dourado incrível. Quem decide é você, o app não aceita nada sozinho. 🚗\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99"
+      ]
+    },
+    {
+      "tipo": "REELS",
+      "dia": "ter",
+      "hora": "07:30",
+      "gancho": "Dourado: a corrida que aparece 1 vez a cada turno",
+      "roteiro": "0-3s: tela escura, brilho dourado, 'Isso aqui é raro'. 3-12s: card DOURADO com estrela girando sobre uma oferta (exemplo ilustrativo). 12-20s: mostra R$/km e R$/hora no card. 20-25s: 'Defina o seu dourado nas Metas'.",
+      "legenda": "Você escolhe quanto é ruim, médio, bom e incrível. Quando a corrida passa da sua meta de ouro, o card brilha. Valores do vídeo são exemplo.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99",
+        "#dicasdemotorista"
+      ]
+    },
+    {
+      "tipo": "IMAGE",
+      "dia": "qua",
+      "hora": "12:00",
+      "gancho": "As 4 cores do ColorDrive e o que cada uma quer dizer",
+      "roteiro": "Arte com 4 faixas coloridas: vermelho 'abaixo da sua meta', laranja 'média', verde 'boa', dourado 'incrível'. Rodapé: 'Você define as metas de R$/km'. Logo do ColorDrive.",
+      "legenda": "Salva esse post pra lembrar. Cada cor mostra o quanto a corrida paga pro SEU bolso, com a meta que você mesmo escolhe.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99"
+      ]
+    },
+    {
+      "tipo": "REELS",
+      "dia": "qui",
+      "hora": "18:30",
+      "gancho": "Conheça a Ny: ela olha seus números e diz o que fazer agora",
+      "roteiro": "0-3s: 'Hoje é sábado, qual o melhor lugar pra ficar?'. 3-18s: tela da Ny com a mensagem (usar texto de exemplo marcado como ILUSTRATIVO): melhor horário, melhor bairro, o que evitar, semana vs. anterior. 18-25s: 'Motorista não tem tempo de ler tabela'.",
+      "legenda": "A Ny lê seus dados de dias parecidos (sábado é diferente de terça, feriado é outro mundo) e diz onde ficar e o que evitar. Texto do vídeo é exemplo.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99",
+        "#ny"
+      ]
+    },
+    {
+      "tipo": "IMAGE",
+      "dia": "sex",
+      "hora": "21:00",
+      "gancho": "Mapa de calor: onde sua hora vale mais",
+      "roteiro": "Print do mapa de calor do app (usar dados de teste) com legenda 'Bairros que mais pagam: Hoje, 7 dias ou 30 dias'. Rodapé: 'Radar: melhores horas por dia útil, sábado, domingo e feriado'.",
+      "legenda": "Pare de rodar no escuro. O mapa de calor e o radar mostram onde e quando as ofertas pagam mais, com base nas SUAS corridas.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99"
+      ]
+    },
+    {
+      "tipo": "REELS",
+      "dia": "sab",
+      "hora": "12:00",
+      "gancho": "Como instalar o ColorDrive em 4 passos",
+      "roteiro": "0-3s: 'Instalar em 1 minuto'. Mostrar os passos da página de instalação em gravação de tela (baixar, permitir, ligar acessibilidade, abrir o app). 20-25s: 'Android 11 ou mais novo. 7 dias grátis, sem cartão'.",
+      "legenda": "Só Android por enquanto (iPhone ainda não). Instalação em 4 passos no site. Dúvida? Pergunta nos comentários.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99"
+      ]
+    },
+    {
+      "tipo": "REELS",
+      "dia": "dom",
+      "hora": "18:30",
+      "gancho": "Pergunta pros motoristas: qual a pior corrida que você já aceitou?",
+      "roteiro": "15s olhando pra câmera, tom de conversa. Fecha: 'Com o card colorido, essa teria vindo VERMELHA'. Pede comentários.",
+      "legenda": "Conta aqui embaixo a pior que você já aceitou 😅 Marca aquele colega que também vive nessa.\n\nTeste 7 dias grátis, sem cartão: colordrive.com.br (Android).",
+      "hashtags": [
+        "#colordrive",
+        "#motoristadeaplicativo",
+        "#uber",
+        "#99"
+      ]
+    }
   ]
 }

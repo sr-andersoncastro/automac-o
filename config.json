@@ -1,15 +1,24 @@
 {
-  "marca": "Nome do seu app",
-  "produto": "Aplicativo que ajuda motoristas de aplicativo a escolher quais corridas vale a pena aceitar (valor por km, tempo, região).",
-  "publico": "Motoristas de aplicativo (Uber, 99, inDrive) no Brasil",
+  "marca": "ColorDrive",
+  "produto": "App Android (Android 11+) que mostra, em cima da oferta da Uber e da 99 (inclusive Negocia), um card colorido com ganho por km, ganho por hora, tempo total, embarque, desembarque, paradas e nota do passageiro. Cores pela meta do próprio motorista: vermelho (abaixo da meta), laranja (média), verde (boa), dourado (incrível). Tem mapa até o embarque e o destino, mapa de calor dos bairros que mais pagam, radar de melhores horas/bairros (dia útil, sábado, domingo, feriado), histórico das ofertas e a Ny, conselheira que diz o melhor horário e bairro e o que evitar. O app NÃO aceita corridas sozinho: o motorista decide. 7 dias grátis sem cartão; planos mensal, trimestral, anual e vitalício. Site: colordrive.com.br",
+  "publico": "Motoristas de aplicativo (Uber e 99) no Brasil, usuários de Android",
   "tom": "direto, parceiro, linguagem simples de motorista, sem enrolação",
-  "posts_por_semana": { "reels": 4, "posts": 3 },
-  "horarios_padrao": ["07:30", "12:00", "18:30", "21:00"],
+  "posts_por_semana": {
+    "reels": 4,
+    "posts": 3
+  },
+  "horarios_padrao": [
+    "07:30",
+    "12:00",
+    "18:30",
+    "21:00"
+  ],
   "regras": [
-    "Nunca prometer ganho garantido nem números de lucro inventados.",
-    "Não citar marcas concorrentes de forma negativa.",
+    "Nunca prometer ganho garantido nem números reais de lucro; valores em exemplos devem ser marcados como ilustrativos.",
+    "Dizer que o app não aceita corridas por você: quem decide é o motorista.",
+    "Mencionar que é só Android quando falar de instalar. Nunca sugerir parceria ou vínculo oficial com Uber ou 99.",
     "Conteúdo 100% original: nada de copiar vídeo ou imagem de terceiros.",
-    "Sempre terminar com um chamado para ação ligado ao app."
+    "Terminar sempre com chamada para ação: 'Teste 7 dias grátis em colordrive.com.br'."
   ],
   "modelo": "claude-sonnet-5-5"
 }
