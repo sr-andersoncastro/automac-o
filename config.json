@@ -1,0 +1,15 @@
+{
+  "marca": "Nome do seu app",
+  "produto": "Aplicativo que ajuda motoristas de aplicativo a escolher quais corridas vale a pena aceitar (valor por km, tempo, região).",
+  "publico": "Motoristas de aplicativo (Uber, 99, inDrive) no Brasil",
+  "tom": "direto, parceiro, linguagem simples de motorista, sem enrolação",
+  "posts_por_semana": { "reels": 4, "posts": 3 },
+  "horarios_padrao": ["07:30", "12:00", "18:30", "21:00"],
+  "regras": [
+    "Nunca prometer ganho garantido nem números de lucro inventados.",
+    "Não citar marcas concorrentes de forma negativa.",
+    "Conteúdo 100% original: nada de copiar vídeo ou imagem de terceiros.",
+    "Sempre terminar com um chamado para ação ligado ao app."
+  ],
+  "modelo": "claude-sonnet-5-5"
+}

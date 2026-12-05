@@ -1,0 +1,13 @@
+{
+  "name": "content-agent",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "insights": "node src/insights.js",
+    "plan": "node src/plan.js",
+    "painel": "node src/server.js",
+    "publicar": "node src/publish.js",
+    "importar": "node src/importar.js",
+    "semana": "node src/insights.js && node src/plan.js"
+  }
+}
